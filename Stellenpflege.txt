@@ -1,0 +1,29 @@
+STELLENBÖRSE – PFLEGE
+
+Die Datenquelle ist dist/jobs-data.json. Der visuelle Editor ist /stellen-pflegen.html.
+Er speichert keine Daten auf einem Server. Datei importieren, Stelle bearbeiten,
+Änderungen übernehmen, JSON exportieren. Die exportierte Datei ersetzt die Datenquelle.
+Im Projektverzeichnis ausführen: node scripts/build-jobs.cjs
+Danach die erzeugten Dateien über den bestehenden Sites-Workflow veröffentlichen.
+
+Für echte Stellen: alle Angaben fachlich bestätigen, demo auf false setzen,
+Arbeitgeber korrekt angeben (bei anonymer Vermittlung: confidential), reale Termine
+eintragen und status active wählen. Geschlossene Angebote auf archived setzen.
+Die aktuelle Site bleibt privat; Suchmaschinen können eine private Site nicht indexieren.
+
+JobPosting-JSON-LD wird nur auf aktiven, nicht abgelaufenen echten Detailseiten erzeugt.
+Musterseiten erhalten noindex und keine JobPosting-Auszeichnung. Die Übersicht enthält
+keine JobPosting-Daten. Remote bedeutet 100 % innerhalb Deutschlands; Hybrid ist
+keine reine Remote-Stelle. Vergütung erscheint sichtbar und identisch im Schema.
+Ein Gehaltsband für Ausbildung beschreibt hier das erste Ausbildungsjahr.
+
+Initiativbewerbung: öffnet das E-Mail-Programm mit einem Entwurf. Kein Versand durch
+die Website, kein Upload und keine serverseitige Speicherung von Bewerberdaten.
+Für ein echtes Pflege-Backend: geschützten Login, Datenbank und Veröffentlichungsprozess
+ergänzen. Der aktuelle Editor ist ausdrücklich ein lokales Import-/Export-Werkzeug.
+
+FORMULAR-UPLOAD-ENTWURF
+Die Initiativbewerbung prüft lokal bis zu drei Anhänge (PDF, DOCX, JPG, PNG; insgesamt 10 MB). Es werden keine Dateien hochgeladen oder versendet. Der E-Mail-Fallback übernimmt nur Text; Dateien müssen im Mailprogramm manuell angehängt werden. Für echten Versand sind ein serverseitiger Endpunkt und ein konfigurierter Maildienst erforderlich. Die Client-Prüfung ersetzt keine serverseitige Datei- und Größenprüfung.
+
+BRANCHENBILDER
+Im Feld Headerbild ist standardmäßig Automatisch nach Berufsfeld gewählt. Alternativ Werkstatt, Lager oder Büro wählen. Die Bildvorschau zeigt das gewählte Motiv; Änderungen werden mit der Stellendatei exportiert. Auch ältere Dateien ohne headerImage verwenden automatisch das Bild zum Berufsfeld.

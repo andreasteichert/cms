@@ -1,0 +1,20 @@
+{
+  "industry": {
+    "label": "Industrie & Handwerk",
+    "src": "/assets/team-werkstatt.png",
+    "alt": "Illustratives KI-Motiv: Facharbeiterin und Facharbeiter in einer modernen Werkstatt",
+    "position": "50% 35%"
+  },
+  "logistics": {
+    "label": "Produktion & Logistik",
+    "src": "/assets/logistik.png",
+    "alt": "Illustratives KI-Motiv: Logistikmitarbeiter mit Scanner in einem hellen Lager",
+    "position": "50% 20%"
+  },
+  "office": {
+    "label": "Büro & Verwaltung",
+    "src": "/assets/buero.png",
+    "alt": "Illustratives KI-Motiv: Mitarbeiterin an ihrem Arbeitsplatz in einem modernen Büro",
+    "position": "50% 37%"
+  }
+}

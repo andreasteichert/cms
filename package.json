@@ -1,0 +1,16 @@
+{
+  "name": "cms-personalservice-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CMS Personalservice – Website und Stellenboerse (Entwurf)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/preview.cjs",
+    "start": "node scripts/preview.cjs",
+    "build": "node scripts/build-site.cjs",
+    "test": "node scripts/check-jobs.cjs && node scripts/check-site.mjs && node scripts/check-pages.cjs",
+    "preview:pages": "node scripts/preview-pages.cjs"
+  }
+}
