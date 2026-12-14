@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {distanceKm,resolvePlace,findPlaces,placeLabel,radiusMatch} from '../dist/geo.mjs';
+assert.equal(distanceKm([0,0],[0,0]),0);
+assert(Math.abs(distanceKm([0,0],[0,1])-111.195)<0.01);
+assert.equal(distanceKm([91,0],[0,0]),null);
+assert(Number.isFinite(distanceKm([0,0],[0,180])));
+const rows=JSON.parse(fs.readFileSync(new URL('../dist/places-de.json',import.meta.url)));
+const o=resolvePlace(rows,'63785'),m=resolvePlace(rows,'63897');
+assert.equal(o[1],'Obernburg am Main');assert.equal(resolvePlace(rows,'obernburg am main')[0],'63785');
+assert.equal(resolvePlace(rows,'Aschaffenburg'),null);
+assert.equal(resolvePlace(rows,placeLabel(rows.find(r=>r[0]==='63739')))[0],'63739');
+assert.equal(resolvePlace(rows,'99999999'),null);assert(findPlaces(rows,'63785').length>0);
+const origin=[o[3],o[4]],target=[m[3],m[4]],d=distanceKm(origin,target);
+assert(d>17&&d<19);assert(!radiusMatch(origin,target,10,false,true));assert(radiusMatch(origin,target,25,false,false));
+assert(radiusMatch(origin,target,d,false,false));assert(!radiusMatch(origin,target,d-0.0001,false,false));
+assert(radiusMatch(origin,null,5,true,true));assert(!radiusMatch(origin,null,5,true,false));assert(!radiusMatch(origin,null,50,false,true));
+console.log('PASS: haversine, radius boundaries, remote handling, missing coordinates, PLZ/name resolution and ambiguous places. Obernburg–Miltenberg: '+d.toFixed(2)+' km');
