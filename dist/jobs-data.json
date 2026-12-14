@@ -36,7 +36,9 @@
       "Arbeitskleidung und persönliche Schutzausrüstung",
       "Weiterbildung zum Staplerfahrer nach Absprache"
     ],
-    "training": "Einarbeitung in Lagertechnik und Warenwirtschaft."
+    "training": "Einarbeitung in Lagertechnik und Warenwirtschaft.",
+    "latitude": 49.8358,
+    "longitude": 9.131
   },
   {
     "demo": true,
@@ -75,7 +77,9 @@
       "30 Urlaubstage im Musterangebot",
       "Fachschulungen zu Steuerungs- und Anlagentechnik"
     ],
-    "training": "Weiterbildung in SPS-Technik nach Abstimmung."
+    "training": "Weiterbildung in SPS-Technik nach Abstimmung.",
+    "latitude": 49.9757,
+    "longitude": 9.1478
   },
   {
     "demo": true,
@@ -114,7 +118,9 @@
       "Arbeitszeit am Vormittag nach Abstimmung",
       "Schulung in der eingesetzten Auftragssoftware"
     ],
-    "training": "Begleitete Einarbeitung und digitale Lernangebote."
+    "training": "Begleitete Einarbeitung und digitale Lernangebote.",
+    "latitude": 49.8358,
+    "longitude": 9.131
   },
   {
     "demo": true,
@@ -153,7 +159,9 @@
       "Vorbereitung auf Zwischen- und Abschlussprüfung",
       "Einblicke in unterschiedliche Abteilungen"
     ],
-    "training": "Vergütung im Beispiel: 1.100 € im ersten, 1.200 € im zweiten und 1.300 € im dritten Ausbildungsjahr."
+    "training": "Vergütung im Beispiel: 1.100 € im ersten, 1.200 € im zweiten und 1.300 € im dritten Ausbildungsjahr.",
+    "latitude": 49.7045,
+    "longitude": 9.2673
   },
   {
     "demo": true,
