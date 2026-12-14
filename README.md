@@ -67,10 +67,18 @@ Die Bild- und Seitenpfade werden beim Build automatisch angepasst. Es müssen ni
 
 ## Weiterhin Entwurf
 
-Musterstellen, lokale Dateiauswahl und Bewerbungsvorschau sind enthalten. Es gibt keinen automatischen Mailversand, keinen Upload-Endpunkt, keine Datenbank und kein geschütztes Backend. Der Mail-Link verlangt manuelles Anhängen der Dateien im E-Mail-Programm. WhatsApp ist ein Dummy, die Slideshow bleibt deaktiviert, eine Umkreissuche ist nicht eingebaut. Der KI-First-Abschnitt beschreibt den Ansatz; ein Matching-Dienst ist nicht implementiert.
+Musterstellen, lokale Dateiauswahl und Bewerbungsvorschau sind enthalten. Es gibt keinen automatischen Mailversand, keinen Upload-Endpunkt, keine Datenbank und kein geschütztes Backend. Der Mail-Link verlangt manuelles Anhängen der Dateien im E-Mail-Programm. WhatsApp ist ein Dummy, die Slideshow bleibt deaktiviert, die Umkreissuche ist integriert. Der KI-First-Abschnitt beschreibt den Ansatz; ein Matching-Dienst ist nicht implementiert.
 
 Das Logo stammt vom Auftraggeber; die Fotomotive sind KI-generierte Illustrationen. Keine pauschale Open-Source-Lizenz für Marken oder Bilder. Impressum, Datenschutz und Über-CMS verweisen auf die bestehende Website. Keine Zugangsdaten oder Git-Historie enthalten. GitHub Pages veröffentlicht diesen Entwurf öffentlich.
 
 ## Prüfung dieses Pakets
 
 30.11.2026: Build und bestehende Tests bestanden. 279 URL-Verweise zusätzlich unter /cms/ und separat unter / geprüft; danach wieder die GitHub-Konfiguration gebaut. Browserprüfung der Startseitenbilder, Navigation, Stellenanzeige mit Logo/Branchenbild sowie JSON-Laden und Bildvorschau in der Stellenpflege bestanden. Vorherige responsive Prüfungen siehe TESTBERICHT.md. Keine Änderung am entfernten GitHub-Repository vorgenommen.
+
+## Umkreissuche ab 13.12.2026
+
+Auf jobs.html einen Ort oder eine deutsche PLZ eingeben und bei mehreren Treffern einen Vorschlag wählen. Es stehen 5, 10, 25, 50 und 100 km zur Wahl. Die Luftlinie ist ein Näherungswert. Deutschlandweite Remote-Angebote sind standardmäßig eingeschlossen und lassen sich abwählen. Der zusätzliche Standortfilter grenzt die Ergebnisse auf einen konkreten Arbeitsort ein.
+
+In der Stellenpflege für örtliche und hybride Angebote Breiten- und Längengrad zusammen hinterlegen. Bei Änderung des Orts werden die Koordinaten geleert. Ohne Koordinaten erscheint die Stelle nur bei deaktivierter Umkreissuche. Nach dem Export die JSON-Datei übernehmen und neu bauen.
+
+Die Berechnung läuft im Browser. Ortsdaten aus [GeoNames](https://download.geonames.org/export/zip/DE.zip) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), auf PLZ, Ort, Bundesland und Koordinaten reduziert und für die Anzeige auf Deutsch angepasst. Der Filterzustand steht in der URL. Tests mit node scripts/check-radius.mjs ausführen.
